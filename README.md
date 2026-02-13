@@ -24,8 +24,10 @@ Output
 Findings are saved in the 'results/' directory, with one file per domain. Results are appended and never overwrite previous findings.
 Recommended Workflow
 •	Collect parameterized URLs (ParamSpider / gau / katana).
+
 •	Run Reflexor for reflection validation.
+
 •	Manually verify execution in browser.
+
 •	Report responsibly.
-Disclaimer
-Reflexor is intended strictly for authorized security testing and educational purposes. Always ensure you have proper permission before testing any target.
+
