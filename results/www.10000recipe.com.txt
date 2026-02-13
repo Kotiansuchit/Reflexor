@@ -1,0 +1,13 @@
+http://www.10000recipe.com/bbs/1412?seq=%27-prompt%288%29-%27
+https://www.10000recipe.com/issue/list.html?types=%27-prompt%288%29-%27
+http://www.10000recipe.com/recipe/list.html?cat2=%27-prompt%288%29-%27
+http://www.10000recipe.com/issue/view.html?cid=%27-prompt%288%29-%27
+http://www.10000recipe.com/bbs/1892?seq=%27-prompt%288%29-%27
+https://www.10000recipe.com/goods/5569?seq=%27-prompt%288%29-%27&referer=1
+http://www.10000recipe.com/shopping/5607?seq=%27-prompt%288%29-%27
+http://www.10000recipe.com/bbs/1921?seq=%27-prompt%288%29-%27
+http://www.10000recipe.com/chef/chef_list.html?order=%27-prompt%288%29-%27
+https://www.10000recipe.com/theme/view.html?theme=%27-prompt%288%29-%27
+https://www.10000recipe.com/issue/view.html?cid=%27-prompt%288%29-%27&types=1&page=1
+https://www.10000recipe.com/issue/view.html?cid=1&types=%27-prompt%288%29-%27&page=1
+http://www.10000recipe.com/bbs/973?seq=%27-prompt%288%29-%27

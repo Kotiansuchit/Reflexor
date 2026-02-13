@@ -1,0 +1,4 @@
+http://www.meteo.hr/naslovnica_aktpod.php?tab=1&sat=%27-prompt%288%29-%27&sat_prije=1&prikaz=1
+http://www.meteo.hr/naslovnica_aktpod.php?tab=1&sat=1&sat_prije=1&prikaz=%27-prompt%288%29-%27
+http://www.meteo.hr/kvaliteta_zraka.php?section=1&post=%27-prompt%288%29-%27&id_komp=1&komp=1
+http://www.meteo.hr/kvaliteta_zraka.php?section=1&post=1&id_komp=%27-prompt%288%29-%27&komp=1
